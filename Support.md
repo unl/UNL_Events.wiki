@@ -7,4 +7,4 @@ The lead developer for the UNL Events Calendar is
 Other developers may be able to help if you are having troubles. They are:
 
 * Michael Fairchild
-* s-mfairch4@unl.edu
+* mfairchild@unl.edu
