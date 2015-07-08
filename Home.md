@@ -1,6 +1,6 @@
 # Welcome to the UNL Events Calendar Wiki!
 
-About
+[About](About)
 
 FAQ
 
