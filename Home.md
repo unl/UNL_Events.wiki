@@ -6,7 +6,7 @@ FAQ
 
 How-to Guides
 
-Support
+[Support](Support)
 
 Latest Changes
 
