@@ -2,7 +2,7 @@
 
 [About](About)
 
-FAQ
+[FAQ](FAQ)
 
 How-to Guides
 
