@@ -16,5 +16,5 @@ Project Stack
 
 Dev Environment Setup
 
-License
+[License](License)
 
