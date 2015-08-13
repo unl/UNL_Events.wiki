@@ -16,7 +16,7 @@ Recurring events will show as a **separate** event on each day they recur on the
 
 ### What is the difference between recurring and ongoing events?
 
-Recurring events are several recurrences of a single event/date/time/location over a time period, whereas an ongoing event is an event that spans several days. For example, a recurring event might be a weekly meeting, but an ongoing event would be like an art exhibit lasting several days, or a week-long career fair. To make an ongoing event in the system, you simply make a single event with an end date on a date after the start date. The system will then put each day after the first under the **ongoing events** header on your calendar. 
+Recurring events are several recurrences of a single event/date/time/location over a time period, whereas an ongoing event is an event that spans several days. For example, a recurring event might be a weekly meeting, but an ongoing event would be like an art exhibit lasting several days, or a week-long career fair. To make an ongoing event in the system, you simply make a single event with an end date on a date after the start date. The system will then put each day after the first under the **ongoing events** header on your publicly-viewable calendar. This header appears right under all your standard events. 
 
 It is possible to have a recurring event where each recurrence is more than one day long, creating both a recurring **and** ongoing event. 
 
