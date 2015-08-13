@@ -1,4 +1,4 @@
-First, please check out the [FAQ](FAQ) page as it may have a quick answer to question you have.
+**First**, please check out the [FAQ](FAQ) page as it may have a quick answer to question you have.
 
 The lead developer for the UNL Events Calendar is 
 
