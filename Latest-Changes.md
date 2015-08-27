@@ -1,0 +1,1 @@
+The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
