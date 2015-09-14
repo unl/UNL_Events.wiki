@@ -8,7 +8,7 @@ How-to Guides
 
 [Support](Support)
 
-Latest Changes
+[Latest Changes](Latest Changes)
 
 ## Developers
 
