@@ -1,3 +1,5 @@
 The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **September 15, 2015**: A minor addition was made to the add users page, explaining that the generated user list includes users who have logged into events.unl.edu/manager and thus created their UNL Events account. Also, a bug with deleting subscriptions was fixed.
+
 * **September 9, 2015**: A minor change was made to the "Subscribe to this calendar via ICS" functionality (note: this is not calendar subscriptions, but pulling the calendar data down to your computer's calendar client). The limit on upcoming events was removed so that these feeds would always see all upcoming events.
