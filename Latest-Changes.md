@@ -1,5 +1,7 @@
 The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **October 9, 2015**: A bug was fixed regarding events on days where Daylight Savings Time switched (e.g. Nov 1 2015). Events made on these days were having troubles with the hour being saved right. That has been fixed and editing and creating events on those days should now work normally.
+
 * **October 5, 2015**: The "Submit an Event" link on the frontend calendar pages got slightly better behavior. It now sends the user to the corresponding "manage calendar" page in the manager, instead of "/manager" where the user's first calendar would be selected. An error pops up if the user does not have permissions but he/she is still able to select a calendar with permissions. 
 
 * **September 15, 2015**: A minor addition was made to the add users page, explaining that the generated user list includes users who have logged into events.unl.edu/manager and thus created their UNL Events account. Also, a bug with deleting subscriptions was fixed.
