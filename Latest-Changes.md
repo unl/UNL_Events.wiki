@@ -1,6 +1,6 @@
 The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
-* **October 19, 2015**: A bug was fixed where an an event with erroneous recurring data could show up in the upcoming view as being in the past.
+* **October 19, 2015**: A bug was fixed where an an event with erroneous recurring data could show up in the upcoming view as being in the past. A bug was also fixed where if the user did not specify an hour for an event, the system would set the start date in 1969. 
 
 * **October 14, 2015**: A major change was made with regard to new calendars. New calendars will now default to having Event Release Preference set to Immediate.
 
