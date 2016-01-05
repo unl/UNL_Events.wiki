@@ -1,4 +1,4 @@
-The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
+The latest **major version** of UNL Events was deployed August 10, 2015. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
 * **January 5, 2016**: UNL Events' framework was updated to 4.1. This should cause very few actual functionality changes. However the breadcrumbs bar style was updated to match the new breadcrumbs. Please report any new 4.1 bugs if you find them!
 
