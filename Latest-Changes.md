@@ -1,5 +1,7 @@
 The latest **major version** of UNL Events was deployed August 10. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **January 5, 2016**: UNL Events' framework was updated to 4.1. This should cause very few actual functionality changes. However the breadcrumbs bar style was updated to match the new breadcrumbs. Please report any new 4.1 bugs if you find them!
+
 * **November 24, 2015**: A minor release went out, including a Delete Calendar feature. This feature allows you to completely remove a calendar, and all its events, from the system. Events that you have created on this calendar, that other users have subscribed to and pulled in, will be removed. It is advised to not do this unless you are absolutely not using the calendar at all. Other changes included some bugfixes for recurring events with multiple datetimes.
 
 * **October 22, 2015**: A bug was fixed where an an event with erroneous recurring data could show up in the upcoming view as being in the past. A bug was fixed with the upcoming view and recurring events; those should be working slightly more dependably now. A bug was also fixed where if the user did not specify an hour for an event, the system would set the start date in 1969. 
