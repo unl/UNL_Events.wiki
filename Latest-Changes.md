@@ -1,5 +1,7 @@
 The latest **major version** of UNL Events was deployed August 10, 2015. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **February 8, 2016**: A Cleanup Old Events button was added on the Manage Calendar page, under the Pending and Past tabs. When clicked, this button will delete all old events on the tab it is on, "cleaning up" large lists of pending or past events that may be slowing the user down. Also, the Manage Calendar page was modified to remember which tab the user was on when working in the same calendar. For example, moving an event to Pending or Upcoming will no longer reset the user to page 1 of the Pending tab.
+
 * **January 26, 2016**: Room number issues were finally fixed. The location room number will now NOT override the event/date/time-specific room number in the details of the event on the frontend. Soon we will be implementing the room number into the widgets and feeds as well.
 
 * **January 5, 2016**: UNL Events' framework was updated to 4.1. This should cause very few actual functionality changes. However the breadcrumbs bar style was updated to match the new breadcrumbs. Please report any new 4.1 bugs if you find them!
