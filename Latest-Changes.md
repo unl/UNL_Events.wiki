@@ -1,5 +1,7 @@
 The latest **major version** of UNL Events was deployed August 10, 2015. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **April 4, 2016**: A minor bug fix went out regarding actions on searched events in the manager. The actions dropdown was simply redirecting users to the calendar's manage page when it should've been doing actions on the event, and that has been remedied.
+
 * **March 8, 2016**: Users can now display the room number of events on events widgets contained in the UNL WDN Framework. A simple parameter will add the room number of the location, or the event's date/time if present, to the event on the event widget. See the [WDN Resources Page](http://wdn.unl.edu/wdn/templates_4.1/examples/#events.html) for an example.
 
 * **February 9, 2016**: Many users were having issues with events not getting deleted or moved, i.e. an event would move to upcoming, but a copy of it would remain in pending. Or an event would take multiple tries to actually delete. This issue was caused by subscriptions and recommendations pulling in multiple copies of the same event to a given calendar. This has been remedied by the code now only allowing one copy of each event per calendar, and clearing up most of the copies of the copied events that were causing the problems. Any further issues with this functionality can be brought to the devs for clarification.
