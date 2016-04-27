@@ -1,5 +1,7 @@
 The latest **major version** of UNL Events was deployed August 10, 2015. This included a manager rework, fixing many functionalities that were decrepit, and updating the interface. 
 
+* **April 27, 2016**: We have removed some functionality regarding the "personal calendar." Upon first entering the events manager, a user was given their own calendar which acted as a starting point for their event creation. However, these personal calendars really don't have a point and led to confusion, as users would accidentally create events on their personal calendar instead of departmental calendar. Thus, these calendars are no longer created and new users are brought to the welcome page, where they will receive directions on getting started with UNL Events.
+
 * **April 4, 2016**: A minor bug fix went out regarding actions on searched events in the manager. The actions dropdown was simply redirecting users to the calendar's manage page when it should've been doing actions on the event, and that has been remedied.
 
 * **March 8, 2016**: Users can now display the room number of events on events widgets contained in the UNL WDN Framework. A simple parameter will add the room number of the location, or the event's date/time if present, to the event on the event widget. See the [WDN Resources Page](http://wdn.unl.edu/wdn/templates_4.1/examples/#events.html) for an example.
